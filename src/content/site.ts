@@ -12,7 +12,7 @@ export const business = {
   address: "大阪府大阪市北区梅田１丁目１番３号",
   building: "大阪駅前第３ビル１１階２号室",
   email: "info@parakeets-works.jp",
-  phone: "070-3865-4918",
+  phone: "090-5611-0895",
   founded: "2026年11月",
   /** 事業の内容。サービスが増えても書き換えずに済むよう、分野で書く */
   activities: ["業務システムの開発・提供"],
